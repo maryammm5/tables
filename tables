@@ -1,0 +1,22 @@
+<table border="1" >
+  <tr>
+    <th>Name</th>
+    <th>Age</th>  
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>walid</td>
+    <td>28</td>
+    <td>jordan</td>
+  </tr>
+  <tr>
+    <td>Jamal</td>
+    <td>35</td>
+    <td>USA</td>
+  </tr>
+  <tr>
+    <td>amro</td>
+    <td>19</td>
+    <td>palestine</td>
+  </tr>
+</table>
